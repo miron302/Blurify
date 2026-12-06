@@ -1,0 +1,8 @@
+Package: com.miron302.blurify
+Name: Blurify
+Version: 1.1.0
+Description: Customise blur intensity system-wide on iOS 16 (arm64 + arm64e).
+Maintainer: Miron302
+Author: Miron302
+Section: Tweaks
+Depends: mobilesubstrate, preferenceloader, firmware (>= 16.0)

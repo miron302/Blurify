@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>Filter</key>
+	<dict>
+		<!-- Every UIKit process (SpringBoard + apps). Tweak.xm's %ctor then bails
+		     out of anything that isn't SpringBoard or a real .app, so daemons and
+		     extensions never get hooked. Do NOT filter on com.apple.Security: it is
+		     linked by boot-critical daemons and breaks userspace reboot. -->
+		<key>Bundles</key>
+		<array>
+			<string>com.apple.UIKit</string>
+		</array>
+	</dict>
+</dict>
+</plist>
